@@ -1,0 +1,23 @@
+{
+  "annonce": { "actif": false, "fr": "", "en": "" },
+  "contact": {
+    "tel1": "+229 01 94 40 46 25",
+    "wa1": "2290194404625",
+    "tel2": "+229 01 62 72 97 21",
+    "wa2": "2290162729721",
+    "facebook": "https://www.facebook.com/profile.php?id=61594877101062",
+    "tiktok": "https://vm.tiktok.com/ZS9my51K8t6bu-mGfGu/"
+  },
+  "prix": [
+    { "logiciel": "scolagest", "prix_fr": "sur devis", "prix_en": "on request" },
+    { "logiciel": "compta", "prix_fr": "sur devis", "prix_en": "on request" },
+    { "logiciel": "pro", "prix_fr": "sur devis", "prix_en": "on request" },
+    { "logiciel": "church", "prix_fr": "sur devis", "prix_en": "on request" },
+    { "logiciel": "hotel", "prix_fr": "sur devis", "prix_en": "on request" },
+    { "logiciel": "resto", "prix_fr": "sur devis", "prix_en": "on request" },
+    { "logiciel": "gestcom", "prix_fr": "sur devis", "prix_en": "on request" },
+    { "logiciel": "locatif", "prix_fr": "sur devis", "prix_en": "on request" }
+  ],
+  "actualites": [],
+  "galerie": []
+}
