@@ -1,0 +1,63 @@
+media:
+  input: media
+  output: /gz-group-digital-site/media
+content:
+  - name: site
+    label: Contenu du site
+    type: file
+    path: site.json
+    format: json
+    fields:
+      - name: annonce
+        label: Bandeau d'annonce (en haut du site)
+        type: object
+        fields:
+          - { name: actif, label: Afficher le bandeau, type: boolean }
+          - { name: fr, label: Texte en français, type: string }
+          - { name: en, label: Texte en anglais, type: string }
+      - name: contact
+        label: Contacts et réseaux
+        type: object
+        fields:
+          - { name: tel1, label: Téléphone 1 (affiché), type: string }
+          - { name: wa1, label: WhatsApp 1 (chiffres seulement, avec 229), type: string }
+          - { name: tel2, label: Téléphone 2 (affiché), type: string }
+          - { name: wa2, label: WhatsApp 2 (chiffres seulement, avec 229), type: string }
+          - { name: facebook, label: Lien Facebook, type: string }
+          - { name: tiktok, label: Lien TikTok, type: string }
+      - name: prix
+        label: Tarifs des logiciels
+        type: object
+        list: true
+        fields:
+          - name: logiciel
+            label: Logiciel
+            type: select
+            options:
+              values: [scolagest, compta, pro, church, hotel, resto, gestcom, locatif]
+          - { name: prix_fr, label: Tarif en français, type: string }
+          - { name: prix_en, label: Tarif en anglais, type: string }
+      - name: actualites
+        label: Actualités
+        type: object
+        list: true
+        fields:
+          - { name: titre_fr, label: Titre en français, type: string }
+          - { name: titre_en, label: Titre en anglais, type: string }
+          - { name: texte_fr, label: Texte en français, type: text }
+          - { name: texte_en, label: Texte en anglais, type: text }
+          - { name: date, label: Date, type: string }
+          - { name: image, label: Image, type: image }
+      - name: galerie
+        label: Galerie photos et vidéos
+        type: object
+        list: true
+        fields:
+          - name: type
+            label: Type
+            type: select
+            options:
+              values: [image, video]
+          - { name: fichier, label: Fichier (photo ou vidéo), type: image }
+          - { name: legende_fr, label: Légende en français, type: string }
+          - { name: legende_en, label: Légende en anglais, type: string }
