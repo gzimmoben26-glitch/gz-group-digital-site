@@ -8,46 +8,159 @@ content:
     path: site.json
     format: json
     fields:
+      - name: apparence
+        label: Apparence et couleurs
+        type: object
+        fields:
+          - name: theme
+            label: Thème de couleurs
+            type: select
+            options:
+              values: [bleu, vert, rouge, violet, orange]
+          - { name: fond_sombre, label: "Couleur fond sombre (ex #0B1B4D, laisser vide = thème)", type: string }
+          - { name: accent, label: "Couleur principale des boutons (ex #1D6FE8)", type: string }
+          - { name: accent_clair, label: "Couleur claire (ex #8CC0FF)", type: string }
+          - { name: fond_page, label: "Couleur du fond de page (ex #F6F8FF)", type: string }
+          - { name: texte, label: "Couleur du texte (ex #14204D)", type: string }
       - name: annonce
         label: Bandeau d'annonce (en haut du site)
         type: object
         fields:
-          - { name: actif, label: Afficher le bandeau, type: boolean }
-          - { name: fr, label: Texte en français, type: string }
-          - { name: en, label: Texte en anglais, type: string }
+          - { name: actif, label: "Afficher le bandeau", type: boolean }
+          - { name: fr, label: "Texte en français", type: string }
+          - { name: en, label: "Texte en anglais", type: string }
+      - name: accueil
+        label: Page d'accueil (haut de page)
+        type: object
+        fields:
+          - { name: tag_fr, label: "Petite phrase au-dessus du titre (français)", type: string }
+          - { name: tag_en, label: "Petite phrase au-dessus du titre (anglais)", type: string }
+          - { name: titre_fr, label: "Titre (mettez *astérisques* autour des mots en couleur) (français)", type: string }
+          - { name: titre_en, label: "Titre (mettez *astérisques* autour des mots en couleur) (anglais)", type: string }
+          - { name: texte_fr, label: "Texte sous le titre (français)", type: text }
+          - { name: texte_en, label: "Texte sous le titre (anglais)", type: text }
+          - { name: bouton1_fr, label: "Bouton 1 (français)", type: string }
+          - { name: bouton1_en, label: "Bouton 1 (anglais)", type: string }
+          - { name: bouton2_fr, label: "Bouton 2 (français)", type: string }
+          - { name: bouton2_en, label: "Bouton 2 (anglais)", type: string }
+          - name: chiffres
+            label: Bandeau de 4 chiffres clés
+            type: object
+            list: true
+            fields:
+              - { name: valeur_fr, label: "Gros mot (français)", type: string }
+              - { name: valeur_en, label: "Gros mot (anglais)", type: string }
+              - { name: libelle_fr, label: "Petit texte (français)", type: string }
+              - { name: libelle_en, label: "Petit texte (anglais)", type: string }
+      - name: logiciels
+        label: Logiciels
+        type: object
+        fields:
+          - { name: titre_fr, label: "Titre de la section (français)", type: string }
+          - { name: titre_en, label: "Titre de la section (anglais)", type: string }
+          - { name: intro_fr, label: "Introduction (français)", type: text }
+          - { name: intro_en, label: "Introduction (anglais)", type: text }
+          - { name: note_fr, label: "Note en bas (français)", type: text }
+          - { name: note_en, label: "Note en bas (anglais)", type: text }
+          - name: liste
+            label: Liste des logiciels
+            type: object
+            list: true
+            fields:
+              - { name: id, label: "Identifiant (ne pas changer pour un logiciel existant)", type: string }
+              - name: categorie
+                label: Catégorie
+                type: select
+                options:
+                  values: [edu, com, eglise, fin]
+              - { name: vedette, label: "Mettre en avant", type: boolean }
+              - { name: nom1, label: "Nom, partie en gras (ex GZ)", type: string }
+              - { name: nom2, label: "Nom, suite (ex COMPTA)", type: string }
+              - { name: type_fr, label: "Type (ex École) (français)", type: string }
+              - { name: type_en, label: "Type (ex École) (anglais)", type: string }
+              - { name: description_fr, label: "Description (français)", type: text }
+              - { name: description_en, label: "Description (anglais)", type: text }
+              - { name: prix_fr, label: "Tarif (français)", type: string }
+              - { name: prix_en, label: "Tarif (anglais)", type: string }
+              - name: groupes
+                label: Groupes de fonctions
+                type: object
+                list: true
+                fields:
+                  - { name: titre_fr, label: "Titre du groupe (français)", type: string }
+                  - { name: titre_en, label: "Titre du groupe (anglais)", type: string }
+                  - name: points
+                    label: Fonctions (une ligne chacune)
+                    type: object
+                    list: true
+                    fields:
+                      - { name: fr, label: "Texte en français", type: string }
+                      - { name: en, label: "Texte en anglais", type: string }
+      - name: atouts
+        label: Atouts (fond sombre)
+        type: object
+        fields:
+          - { name: titre_fr, label: "Titre de la section (français)", type: string }
+          - { name: titre_en, label: "Titre de la section (anglais)", type: string }
+          - { name: intro_fr, label: "Introduction (français)", type: text }
+          - { name: intro_en, label: "Introduction (anglais)", type: text }
+          - name: liste
+            label: Les atouts
+            type: object
+            list: true
+            fields:
+              - { name: titre_fr, label: "Titre (français)", type: string }
+              - { name: titre_en, label: "Titre (anglais)", type: string }
+              - { name: texte_fr, label: "Texte (français)", type: text }
+              - { name: texte_en, label: "Texte (anglais)", type: text }
+      - name: etapes
+        label: Démarrer en trois étapes
+        type: object
+        fields:
+          - { name: titre_fr, label: "Titre de la section (français)", type: string }
+          - { name: titre_en, label: "Titre de la section (anglais)", type: string }
+          - name: liste
+            label: Les étapes
+            type: object
+            list: true
+            fields:
+              - { name: titre_fr, label: "Titre (français)", type: string }
+              - { name: titre_en, label: "Titre (anglais)", type: string }
+              - { name: texte_fr, label: "Texte (français)", type: text }
+              - { name: texte_en, label: "Texte (anglais)", type: text }
       - name: contact
         label: Contacts et réseaux
         type: object
         fields:
-          - { name: tel1, label: Téléphone 1 (affiché), type: string }
-          - { name: wa1, label: WhatsApp 1 (chiffres seulement, avec 229), type: string }
-          - { name: tel2, label: Téléphone 2 (affiché), type: string }
-          - { name: wa2, label: WhatsApp 2 (chiffres seulement, avec 229), type: string }
-          - { name: facebook, label: Lien Facebook, type: string }
-          - { name: tiktok, label: Lien TikTok, type: string }
-      - name: prix
-        label: Tarifs des logiciels
+          - { name: tel1, label: "Téléphone 1 (affiché)", type: string }
+          - { name: wa1, label: "WhatsApp 1 (chiffres seulement, avec 229)", type: string }
+          - { name: tel2, label: "Téléphone 2 (affiché)", type: string }
+          - { name: wa2, label: "WhatsApp 2 (chiffres seulement, avec 229)", type: string }
+          - { name: facebook, label: "Lien Facebook", type: string }
+          - { name: tiktok, label: "Lien TikTok", type: string }
+          - { name: titre_fr, label: "Titre (français)", type: string }
+          - { name: titre_en, label: "Titre (anglais)", type: string }
+          - { name: intro_fr, label: "Introduction (français)", type: text }
+          - { name: intro_en, label: "Introduction (anglais)", type: text }
+          - { name: note_fr, label: "Note sous les numéros (français)", type: text }
+          - { name: note_en, label: "Note sous les numéros (anglais)", type: text }
+      - name: pied
+        label: Bas de page
         type: object
-        list: true
         fields:
-          - name: logiciel
-            label: Logiciel
-            type: select
-            options:
-              values: [scolagest, compta, pro, church, hotel, resto, gestcom, locatif]
-          - { name: prix_fr, label: Tarif en français, type: string }
-          - { name: prix_en, label: Tarif en anglais, type: string }
+          - { name: ligne_fr, label: "Ligne sous le nom (français)", type: string }
+          - { name: ligne_en, label: "Ligne sous le nom (anglais)", type: string }
       - name: actualites
         label: Actualités
         type: object
         list: true
         fields:
-          - { name: titre_fr, label: Titre en français, type: string }
-          - { name: titre_en, label: Titre en anglais, type: string }
-          - { name: texte_fr, label: Texte en français, type: text }
-          - { name: texte_en, label: Texte en anglais, type: text }
-          - { name: date, label: Date, type: string }
-          - { name: image, label: Image, type: image }
+          - { name: titre_fr, label: "Titre (français)", type: string }
+          - { name: titre_en, label: "Titre (anglais)", type: string }
+          - { name: texte_fr, label: "Texte (français)", type: text }
+          - { name: texte_en, label: "Texte (anglais)", type: text }
+          - { name: date, label: "Date", type: string }
+          - { name: image, label: "Image", type: image }
       - name: galerie
         label: Galerie photos et vidéos
         type: object
@@ -58,6 +171,6 @@ content:
             type: select
             options:
               values: [image, video]
-          - { name: fichier, label: Fichier (photo ou vidéo), type: image }
-          - { name: legende_fr, label: Légende en français, type: string }
-          - { name: legende_en, label: Légende en anglais, type: string }
+          - { name: fichier, label: "Fichier (photo ou vidéo)", type: image }
+          - { name: legende_fr, label: "Légende (français)", type: string }
+          - { name: legende_en, label: "Légende (anglais)", type: string }
