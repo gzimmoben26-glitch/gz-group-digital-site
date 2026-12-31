@@ -1,0 +1,11 @@
+{
+  "apparence": {
+    "theme": "vert",
+    "fond_sombre": "Blanc "
+  },
+  "annonce": {
+    "actif": true,
+    "fr": "Bienvenue chez GZ Group Digital. Nous créons des logiciels de gestion pour les écoles, les entreprises, les églises, les hôtels et les restaurants, partout en Afrique. Découvrez nos solutions, ou écrivez-nous pour une démonstration gratuite.",
+    "en": "Welcome to GZ Group Digital. We build management software for schools, businesses, churches, hotels and restaurants across Africa. Explore our solutions, or message us for a free demonstration."
+  }
+}
