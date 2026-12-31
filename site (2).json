@@ -1,0 +1,667 @@
+{
+ "apparence": {
+  "theme": "bleu",
+  "fond_sombre": "",
+  "accent": "",
+  "accent_clair": "",
+  "fond_page": "",
+  "texte": ""
+ },
+ "annonce": {
+  "actif": false,
+  "fr": "",
+  "en": ""
+ },
+ "contact": {
+  "tel1": "+229 01 94 40 46 25",
+  "wa1": "2290194404625",
+  "tel2": "+229 01 62 72 97 21",
+  "wa2": "2290162729721",
+  "facebook": "https://www.facebook.com/profile.php?id=61594877101062",
+  "tiktok": "https://vm.tiktok.com/ZS9my51K8t6bu-mGfGu/",
+  "titre_fr": "Parlons de votre projet",
+  "titre_en": "Let’s talk about your project",
+  "intro_fr": "Une démonstration, un devis ou une question : écrivez-nous sur WhatsApp ou appelez.",
+  "intro_en": "A demo, a quote or a question: message us on WhatsApp or call.",
+  "note_fr": "Abomey-Calavi, Bénin. Clients partout en Afrique, accompagnement à distance et sur place.",
+  "note_en": "Abomey-Calavi, Benin. Clients across Africa, support remotely and on site."
+ },
+ "accueil": {
+  "tag_fr": "Stratégie · Création · Performance",
+  "tag_en": "Strategy · Creation · Performance",
+  "titre_fr": "Gérez votre structure *depuis votre téléphone.*",
+  "titre_en": "Run your organisation *from your phone.*",
+  "texte_fr": "École, comptabilité, hôtel, restaurant, église, commerce, location : huit logiciels de gestion conçus pour l’Afrique, qui fonctionnent sur téléphone comme sur ordinateur.",
+  "texte_en": "School, accounting, hotel, restaurant, church, trade, rentals: eight management software products built for Africa, working on your phone as well as on a computer.",
+  "bouton1_fr": "Demander une démonstration",
+  "bouton1_en": "Request a demonstration",
+  "bouton2_fr": "Voir les logiciels",
+  "bouton2_en": "See the software",
+  "chiffres": [
+   {
+    "valeur_fr": "8",
+    "valeur_en": "8",
+    "libelle_fr": "logiciels métier",
+    "libelle_en": "business software products"
+   },
+   {
+    "valeur_fr": "Mobile",
+    "valeur_en": "Mobile",
+    "libelle_fr": "téléphone et ordinateur",
+    "libelle_en": "phone and computer"
+   },
+   {
+    "valeur_fr": "Mobile money",
+    "valeur_en": "Mobile money",
+    "libelle_fr": "paiement en ligne FedaPay",
+    "libelle_en": "online payment with FedaPay"
+   },
+   {
+    "valeur_fr": "Afrique",
+    "valeur_en": "Africa",
+    "libelle_fr": "d’Abomey-Calavi au continent",
+    "libelle_en": "from Abomey-Calavi to the continent"
+   }
+  ]
+ },
+ "logiciels": {
+  "titre_fr": "Un logiciel pour chaque métier",
+  "titre_en": "One software for every trade",
+  "intro_fr": "Chaque produit a ses menus, ses rôles et ses états imprimables. Ouvrez « Voir toutes les fonctions » pour le détail.",
+  "intro_en": "Each product has its own menus, roles and printable statements. Open “See all features” for the details.",
+  "note_fr": "Les logiciels sont aujourd’hui disponibles en français. Une version en anglais est prévue pour les pays anglophones.",
+  "note_en": "The software is currently available in French. An English version is planned for English-speaking countries.",
+  "liste": [
+   {
+    "id": "scolagest",
+    "categorie": "edu",
+    "vedette": true,
+    "nom1": "SCOLA",
+    "nom2": "GEST",
+    "type_fr": "Éducation",
+    "type_en": "Education",
+    "description_fr": "Enseignement général : maternelle, primaire, collège et lycée. De l’inscription au bulletin, de la caisse à l’inspection.",
+    "description_en": "General education: nursery, primary, junior and senior secondary. From enrolment to report cards, from the cash desk to school inspection.",
+    "prix_fr": "sur devis",
+    "prix_en": "on request",
+    "groupes": [
+     {
+      "titre_fr": "Inscriptions et scolarité",
+      "titre_en": "Enrolment and fees",
+      "points": [
+       {
+        "fr": "Fiches d’inscription avec photo et QR code, réinscriptions, passage en classe supérieure, abandons",
+        "en": "Enrolment forms with photo and QR code, re-enrolment, class promotion, dropouts"
+       },
+       {
+        "fr": "Paiements et quittances, tranches, moratoires, relances des impayés",
+        "en": "Payments and receipts, instalments, payment extensions, overdue reminders"
+       },
+       {
+        "fr": "Paiement en ligne FedaPay pour les parents",
+        "en": "Online payment through FedaPay for parents"
+       },
+       {
+        "fr": "Facture simple avec QR code ou facture normalisée e-MECeF",
+        "en": "Simple invoice with QR code or standardised e-MECeF invoice (Benin)"
+       },
+       {
+        "fr": "Cantine, internat et transport scolaire",
+        "en": "Canteen, boarding and school transport"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Pédagogie et examens",
+      "titre_en": "Teaching and exams",
+      "points": [
+       {
+        "fr": "Matières, emplois du temps, notes, bulletins, statistiques, conseils de classe",
+        "en": "Subjects, timetables, marks, report cards, statistics, class councils"
+       },
+       {
+        "fr": "Examens blancs : sessions, candidats, salles, surveillants, résultats",
+        "en": "Mock exams: sessions, candidates, rooms, invigilators, results"
+       },
+       {
+        "fr": "Présences, absences, retards et notes de conduite reportées sur le bulletin",
+        "en": "Attendance, absences, lateness and conduct marks carried onto the report card"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Maternelle et primaire",
+      "titre_en": "Nursery and primary",
+      "points": [
+       {
+        "fr": "« Ma classe » : chaque enseignant suit sa classe (effectif, contacts des parents, résultats)",
+        "en": "“My class”: each teacher follows their own class (roll, parent contacts, results)"
+       },
+       {
+        "fr": "Registre d’appel et journal de classe avec visa de la direction",
+        "en": "Daily roll call and class log signed off by the head teacher"
+       },
+       {
+        "fr": "Évaluations mensuelles",
+        "en": "Monthly assessments"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Administration et finances",
+      "titre_en": "Administration and finance",
+      "points": [
+       {
+        "fr": "Cartes scolaires, certificats, attestations, courriers, archivage, agenda",
+        "en": "School cards, certificates, attestations, letters, archiving, calendar"
+       },
+       {
+        "fr": "Personnel, salaires et fiches de paie, vacations, caisse de dépenses",
+        "en": "Staff, payroll and payslips, part-time teaching hours, expense cash book"
+       },
+       {
+        "fr": "Grand livre, balance, trésorerie, bilan, budget de l’établissement",
+        "en": "General ledger, trial balance, cash position, balance sheet, school budget"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Parents, élèves et tutelle",
+      "titre_en": "Parents, pupils and authorities",
+      "points": [
+       {
+        "fr": "Espace parent et espace élève : notes, bulletins, absences, paiements",
+        "en": "Parent and pupil portals: marks, reports, absences, payments"
+       },
+       {
+        "fr": "Messages aux parents, réunions en ligne",
+        "en": "Messages to parents, online meetings"
+       },
+       {
+        "fr": "Liaison avec EducMaster",
+        "en": "EducMaster link"
+       },
+       {
+        "fr": "Circonscription scolaire et département : visites et PV, courrier, personnel, plan de travail annuel (PTA), exécution budgétaire et justification",
+        "en": "School district and regional office: visits and reports, mail, staff, annual work plan (PTA), budget execution and justification"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "compta",
+    "categorie": "edu",
+    "vedette": false,
+    "nom1": "GZ ",
+    "nom2": "COMPTA",
+    "type_fr": "Éducation technique",
+    "type_en": "Technical education",
+    "description_fr": "Gestion scolaire et comptable des établissements d’enseignement technique : le censorat et la comptabilité travaillent sur les mêmes données.",
+    "description_en": "School and accounting management for technical education: the academic office and the bursar work on the same data.",
+    "prix_fr": "sur devis",
+    "prix_en": "on request",
+    "groupes": [
+     {
+      "titre_fr": "Scolarité et recettes",
+      "titre_en": "Fees and income",
+      "points": [
+       {
+        "fr": "Inscriptions, paiements et quittances, relances des impayés, moratoires",
+        "en": "Enrolment, payments and receipts, overdue reminders, payment extensions"
+       },
+       {
+        "fr": "Paiement en ligne FedaPay",
+        "en": "Online payment through FedaPay"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Comptabilité",
+      "titre_en": "Accounting",
+      "points": [
+       {
+        "fr": "Caisse de dépenses, dépôts bancaires, écritures comptables verrouillées après validation",
+        "en": "Expense cash book, bank deposits, accounting entries locked after validation"
+       },
+       {
+        "fr": "Grand livre, balance, trésorerie, bilan financier",
+        "en": "General ledger, trial balance, cash position, financial statements"
+       },
+       {
+        "fr": "Personnel, salaires et fiches de paie, états de vacation avec signatures",
+        "en": "Staff, payroll and payslips, part-time teaching statements with signatures"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Pilotage",
+      "titre_en": "Management",
+      "points": [
+       {
+        "fr": "Liaison censorat et comptabilité par réseau local",
+        "en": "Academic office and accounts linked over the local network"
+       },
+       {
+        "fr": "Vue centrale multi-sites pour les groupes d’établissements",
+        "en": "Central multi-site view for groups of schools"
+       },
+       {
+        "fr": "Journal d’activité de chaque opération",
+        "en": "Activity log of every operation"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pro",
+    "categorie": "fin",
+    "vedette": false,
+    "nom1": "GZ COMPTA ",
+    "nom2": "PRO",
+    "type_fr": "Comptabilité",
+    "type_en": "Accounting",
+    "description_fr": "Comptabilité SYSCOHADA révisé pour les entreprises, cabinets et organisations de la zone OHADA.",
+    "description_en": "Revised SYSCOHADA accounting for businesses, firms and organisations in the OHADA zone.",
+    "prix_fr": "sur devis",
+    "prix_en": "on request",
+    "groupes": [
+     {
+      "titre_fr": "Fonctions comptables",
+      "titre_en": "Accounting functions",
+      "points": [
+       {
+        "fr": "Saisie des écritures et journaux",
+        "en": "Entry of transactions and journals"
+       },
+       {
+        "fr": "Grand livre, balance, bilan",
+        "en": "General ledger, trial balance, balance sheet"
+       },
+       {
+        "fr": "TVA, banque, rapprochement",
+        "en": "VAT, bank, reconciliation"
+       },
+       {
+        "fr": "Tiers (clients, fournisseurs) et lettrage",
+        "en": "Third parties (customers, suppliers) and matching"
+       },
+       {
+        "fr": "Immobilisations",
+        "en": "Fixed assets"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "church",
+    "categorie": "eglise",
+    "vedette": false,
+    "nom1": "GZ CHURCH ",
+    "nom2": "MANAG",
+    "type_fr": "Église",
+    "type_en": "Church",
+    "description_fr": "Églises et paroisses : fidèles, dîmes, dons en ligne, sacrements, agenda et comptabilité, avec un espace pour chaque fidèle.",
+    "description_en": "Churches and parishes: members, tithes, online giving, sacraments, calendar and accounting, with a space for every member.",
+    "prix_fr": "sur devis",
+    "prix_en": "on request",
+    "groupes": [
+     {
+      "titre_fr": "Fidèles et vie de l’église",
+      "titre_en": "Members and church life",
+      "points": [
+       {
+        "fr": "Fichier des fidèles, donateurs, partenaires et bienfaiteurs, groupes et stations",
+        "en": "Register of members, donors, partners and benefactors, groups and stations"
+       },
+       {
+        "fr": "Sacrements : baptême, communion, confirmation, mariage, funérailles, avec numérotation et certificat",
+        "en": "Sacraments: baptism, communion, confirmation, marriage, funerals, with numbering and certificate"
+       },
+       {
+        "fr": "Agenda des célébrations et programme des cultes",
+        "en": "Calendar of celebrations and service schedule"
+       },
+       {
+        "fr": "Relances par WhatsApp",
+        "en": "Reminders by WhatsApp"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Dons et finances",
+      "titre_en": "Giving and finance",
+      "points": [
+       {
+        "fr": "Dîmes, offrandes et dons, y compris en ligne (FedaPay)",
+        "en": "Tithes, offerings and gifts, including online (FedaPay)"
+       },
+       {
+        "fr": "Projets et campagnes de collecte",
+        "en": "Projects and fundraising campaigns"
+       },
+       {
+        "fr": "Budget annuel, compte de résultat avec comparaison à l’année précédente, bilan de trésorerie, balance",
+        "en": "Annual budget, income statement with prior-year comparison, cash statement, trial balance"
+       },
+       {
+        "fr": "États par période, avec aperçu, impression et PDF sur téléphone",
+        "en": "Statements by period, with preview, print and PDF on your phone"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Espace du fidèle",
+      "titre_en": "Member area",
+      "points": [
+       {
+        "fr": "Le fidèle donne sa dîme et fait sa demande de messe en ligne",
+        "en": "Members pay their tithe and request a Mass online"
+       },
+       {
+        "fr": "Agenda public et messages de la paroisse",
+        "en": "Public calendar and parish messages"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "hotel",
+    "categorie": "com",
+    "vedette": false,
+    "nom1": "GZ ",
+    "nom2": "HÔTEL",
+    "type_fr": "Hôtellerie",
+    "type_en": "Hospitality",
+    "description_fr": "Hôtels et auberges : des réservations à la facture de départ, avec la caisse et la comptabilité.",
+    "description_en": "Hotels and guesthouses: from booking to the check-out invoice, with the cash book and accounting.",
+    "prix_fr": "sur devis",
+    "prix_en": "on request",
+    "groupes": [
+     {
+      "titre_fr": "Exploitation",
+      "titre_en": "Operations",
+      "points": [
+       {
+        "fr": "Tableau de bord : occupation, chiffre d’affaires, encaissements, créances",
+        "en": "Dashboard: occupancy, revenue, receipts, receivables"
+       },
+       {
+        "fr": "Chambres : types, tarifs, état",
+        "en": "Rooms: types, rates, status"
+       },
+       {
+        "fr": "Réservations et arrivées (check-in)",
+        "en": "Bookings and arrivals (check-in)"
+       },
+       {
+        "fr": "Séjours et consommations par chambre, facture et départ (check-out)",
+        "en": "Stays and room charges, invoice and check-out"
+       },
+       {
+        "fr": "Suivi du ménage",
+        "en": "Housekeeping status"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Clients et finances",
+      "titre_en": "Guests and finance",
+      "points": [
+       {
+        "fr": "Fichier clients et historique des séjours",
+        "en": "Guest register and stay history"
+       },
+       {
+        "fr": "Caisse du jour, petites dépenses avec justificatifs",
+        "en": "Daily cash book, petty cash with receipts"
+       },
+       {
+        "fr": "Fournisseurs et achats, personnel et paie",
+        "en": "Suppliers and purchases, staff and payroll"
+       },
+       {
+        "fr": "Comptabilité et rapport mensuel imprimable",
+        "en": "Accounting and printable monthly report"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "resto",
+    "categorie": "com",
+    "vedette": false,
+    "nom1": "GZ ",
+    "nom2": "RESTO",
+    "type_fr": "Restauration",
+    "type_en": "Food service",
+    "description_fr": "Restaurants, bars et maquis : prise de commande par table, stock, caisse et rapports de ventes.",
+    "description_en": "Restaurants, bars and local eateries: table orders, stock, cash book and sales reports.",
+    "prix_fr": "sur devis",
+    "prix_en": "on request",
+    "groupes": [
+     {
+      "titre_fr": "Service",
+      "titre_en": "Service",
+      "points": [
+       {
+        "fr": "Commandes par table et encaissement",
+        "en": "Orders by table and payment"
+       },
+       {
+        "fr": "Carte : articles, prix, stock et alertes",
+        "en": "Menu: items, prices, stock and alerts"
+       },
+       {
+        "fr": "Inventaire : comptage et écarts",
+        "en": "Stock-taking: counts and differences"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Gestion",
+      "titre_en": "Management",
+      "points": [
+       {
+        "fr": "Tableau de bord : chiffre d’affaires, commandes, panier moyen",
+        "en": "Dashboard: revenue, orders, average basket"
+       },
+       {
+        "fr": "Caisse du jour par mode de paiement, petites dépenses",
+        "en": "Daily cash book by payment method, petty cash"
+       },
+       {
+        "fr": "Fournisseurs et achats, personnel et paie",
+        "en": "Suppliers and purchases, staff and payroll"
+       },
+       {
+        "fr": "Rapports de ventes par jour, serveur, article et mode de paiement",
+        "en": "Sales reports by day, waiter, item and payment method"
+       },
+       {
+        "fr": "Comptabilité",
+        "en": "Accounting"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "gestcom",
+    "categorie": "com",
+    "vedette": false,
+    "nom1": "GZ GESTCOM ",
+    "nom2": "PLUS",
+    "type_fr": "Commerce",
+    "type_en": "Trade",
+    "description_fr": "Commerce, stock et comptabilité pour boutiques, grossistes et entreprises.",
+    "description_en": "Trade, stock and accounting for shops, wholesalers and businesses.",
+    "prix_fr": "sur devis",
+    "prix_en": "on request",
+    "groupes": [
+     {
+      "titre_fr": "Ventes et achats",
+      "titre_en": "Sales and purchases",
+      "points": [
+       {
+        "fr": "Ventes et clients",
+        "en": "Sales and customers"
+       },
+       {
+        "fr": "Achats et fournisseurs",
+        "en": "Purchases and suppliers"
+       },
+       {
+        "fr": "Facturation avec QR code ou facture normalisée e-MECeF",
+        "en": "Invoicing with QR code or standardised e-MECeF invoice (Benin)"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Stock et caisse",
+      "titre_en": "Stock and cash",
+      "points": [
+       {
+        "fr": "Articles, mouvements de stock, alertes",
+        "en": "Items, stock movements, alerts"
+       },
+       {
+        "fr": "Inventaire",
+        "en": "Stock-taking"
+       },
+       {
+        "fr": "Caisse et dépenses",
+        "en": "Cash book and expenses"
+       }
+      ]
+     },
+     {
+      "titre_fr": "Pilotage",
+      "titre_en": "Management",
+      "points": [
+       {
+        "fr": "Tableau de bord et alertes",
+        "en": "Dashboard and alerts"
+       },
+       {
+        "fr": "Statistiques et bilans",
+        "en": "Statistics and financial statements"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "locatif",
+    "categorie": "com",
+    "vedette": false,
+    "nom1": "GZ ",
+    "nom2": "LOCATIF",
+    "type_fr": "Immobilier",
+    "type_en": "Real estate",
+    "description_fr": "Gestion locative pour propriétaires, bailleurs et agences immobilières.",
+    "description_en": "Rental management for owners, landlords and estate agents.",
+    "prix_fr": "sur devis",
+    "prix_en": "on request",
+    "groupes": [
+     {
+      "titre_fr": "Gestion locative",
+      "titre_en": "Rental management",
+      "points": [
+       {
+        "fr": "Biens, logements et locataires",
+        "en": "Properties, units and tenants"
+       },
+       {
+        "fr": "Loyers, quittances et relances",
+        "en": "Rents, receipts and reminders"
+       },
+       {
+        "fr": "Suivi des encaissements et des dépenses",
+        "en": "Tracking of income and expenses"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "atouts": {
+  "titre_fr": "Pensé pour le terrain",
+  "titre_en": "Built for the field",
+  "intro_fr": "Des outils qui tiennent compte de la façon dont on travaille en Afrique : téléphone d’abord, paiement mobile, documents imprimés et signés.",
+  "intro_en": "Tools that reflect how work is done in Africa: phone first, mobile payment, printed and signed documents.",
+  "liste": [
+   {
+    "titre_fr": "Sur téléphone",
+    "titre_en": "On your phone",
+    "texte_fr": "Application installable, écrans compacts, aperçu et impression des états depuis le téléphone.",
+    "texte_en": "Installable app, compact screens, preview and print of statements from your phone."
+   },
+   {
+    "titre_fr": "Paiement mobile",
+    "titre_en": "Mobile payment",
+    "texte_fr": "Encaissement en ligne par FedaPay : scolarité, dîmes et dons, avec suivi en comptabilité.",
+    "texte_en": "Online collection with FedaPay: school fees, tithes and gifts, tracked in the accounts."
+   },
+   {
+    "titre_fr": "Comptes par rôle",
+    "titre_en": "Role-based accounts",
+    "texte_fr": "Directeur, comptable, secrétaire, enseignant, parent : chacun voit seulement ce qui le concerne.",
+    "texte_en": "Director, accountant, secretary, teacher, parent: everyone sees only what concerns them."
+   },
+   {
+    "titre_fr": "États imprimables",
+    "titre_en": "Printable statements",
+    "texte_fr": "Bulletins, quittances, grand livre, bilan, plan de travail annuel : prêts à imprimer ou à exporter.",
+    "texte_en": "Report cards, receipts, ledger, balance sheet, annual work plan: ready to print or export."
+   },
+   {
+    "titre_fr": "Plusieurs sites",
+    "titre_en": "Several sites",
+    "texte_fr": "Un groupe avec plusieurs établissements suit tout depuis une vue centrale.",
+    "texte_en": "A group with several establishments follows everything from one central view."
+   },
+   {
+    "titre_fr": "Traçabilité",
+    "titre_en": "Traceability",
+    "texte_fr": "Écritures verrouillées après validation et journal d’activité pour garder la trace de chaque opération.",
+    "texte_en": "Entries locked after validation and an activity log to keep a record of every operation."
+   }
+  ]
+ },
+ "etapes": {
+  "titre_fr": "Démarrer en trois étapes",
+  "titre_en": "Get started in three steps",
+  "liste": [
+   {
+    "titre_fr": "Vous nous écrivez",
+    "titre_en": "You contact us",
+    "texte_fr": "Dites-nous votre métier et la taille de votre structure.",
+    "texte_en": "Tell us your trade and the size of your organisation."
+   },
+   {
+    "titre_fr": "Nous préparons votre espace",
+    "titre_en": "We prepare your space",
+    "texte_fr": "Paramétrage, comptes des utilisateurs et reprise de vos listes.",
+    "texte_en": "Setup, user accounts and import of your lists."
+   },
+   {
+    "titre_fr": "Vous travaillez",
+    "titre_en": "You get to work",
+    "texte_fr": "Formation de l’équipe, puis assistance à la prise en main.",
+    "texte_en": "Team training, then support while you get started."
+   }
+  ]
+ },
+ "pied": {
+  "ligne_fr": "Logiciels de gestion · Abomey-Calavi, Bénin",
+  "ligne_en": "Management software · Abomey-Calavi, Benin"
+ },
+ "actualites": [],
+ "galerie": []
+}
